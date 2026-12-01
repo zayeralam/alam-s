@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 533" fill="none">
+  <rect width="400" height="533" fill="#E8E3D9"/>
+  <rect x="140" y="80" width="120" height="140" rx="60" fill="#BCB8B2" opacity="0.5"/>
+  <ellipse cx="200" cy="360" rx="130" ry="110" fill="#BCB8B2" opacity="0.35"/>
+  <text x="200" y="490" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#8A8580" letter-spacing="2">MZA</text>
+</svg>
